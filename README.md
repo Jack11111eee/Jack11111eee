@@ -45,24 +45,13 @@ Once your tokscale.ai profile is active, replace the <picture> block above with 
 
 ---
 
-### Yearly & Streak
+### 2026 Wrapped
 
-<table>
-  <tr>
-    <td valign="middle" align="center">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./profile/streak-dark.svg" />
-        <source media="(prefers-color-scheme: light)" srcset="./profile/streak-light.svg" />
-        <img alt="GitHub Streak Stats" src="./profile/streak-dark.svg" />
-      </picture>
-    </td>
-    <td valign="middle" align="center">
-      <a href="https://git-wrapped.com/">
-        <img src="./assets/git-wrapped-2026.jpg" alt="Git Wrapped 2026" width="260" />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://git-wrapped.com/">
+    <img src="./assets/git-wrapped-2026.jpg" alt="Git Wrapped 2026" width="100%" />
+  </a>
+</p>
 
 ---
 

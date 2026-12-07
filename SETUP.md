@@ -32,11 +32,10 @@ gh repo create Jack11111eee/Jack11111eee --public --source=. --remote=origin --p
    - Name 填：`METRICS_TOKEN`
    - Secret 填：刚才生成的 Token
 3. 进入仓库的 **Actions** 标签页，依次点击并手动运行 **Run workflow**：
-   - `Update Streak Stats`（生成 `profile/streak-dark.svg` 和 `streak-light.svg`）
    - `Update Contribution Analytics`（生成 `profile/metrics-dark.svg` 和 `metrics-light.svg`）
    - `Generate Contribution Snake`（生成 `output` 分支上的深/浅色贪吃蛇 SVG）
 
-> `lowlighter/metrics` 的 `classic` 模板自带 GitHub 原生亮/暗 CSS 适配；之后这三个 workflow 都会在每天北京时间 `11:00–11:30` 自动跑一次，完全免维护。
+> `lowlighter/metrics` 的 `classic` 模板自带 GitHub 原生亮/暗 CSS 适配；之后这两个 workflow 都会在每天北京时间 `11:00–11:30` 自动跑一次，完全免维护。
 
 ---
 
@@ -48,7 +47,7 @@ gh repo create Jack11111eee/Jack11111eee --public --source=. --remote=origin --p
    - 终端跑一次 `bunx tokscale login` 同步你的 Claude Code / Codex / OpenCode 用量；
    - 到 `README.md` 的 `### AI Token Telemetry` 下，删掉占位 `<picture>`，取消下面注释的 `<a href="https://tokscale.ai/...">` 即可。
 2. **更新 `git-wrapped.com`（已嵌入）**：
-   - 你的 2026 年度卡片已经保存到 `./assets/git-wrapped-2026.jpg` 并嵌入到 `### Yearly & Streak` 右侧；之后跨年只需替换该图片文件即可。
+   - 你的 2026 年度卡片已经保存到 `./assets/git-wrapped-2026.jpg` 并全宽嵌入到 `### 2026 Wrapped` 下；之后跨年只需替换该图片文件即可。
 3. **上线个人主页 / 博客链接**：
    - 等你的个人主页部署好后，把 `About Me` 表格里 `Personal Site / Blog *(coming soon)*` 改成 `[your-domain.dev](https://your-domain.dev)` 即可。
 

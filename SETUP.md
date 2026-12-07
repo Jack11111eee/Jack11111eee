@@ -23,8 +23,8 @@
    - 你的 2026 年度卡片保存在 `./assets/git-wrapped-2026.jpg` 并全宽展示；跨年只需替换该图片文件即可。
 3. **上线个人主页链接**：
    - 等你的个人主页部署好后，把 `About Me` 里的 `Personal Site *(coming soon)*` 改成 `[your-domain.dev](https://your-domain.dev)` 即可。
-4. **11 家模型滚动滑条**：
-   - 位于 `./assets/models-marquee-dark.svg` 与 `./assets/models-marquee-light.svg`（图标来自 MIT 协议开源图标库 `@lobehub/icons`）。
+4. **19 家模型/厂商滚动滑条**：
+   - 位于 `./assets/models-marquee-dark.svg` 与 `./assets/models-marquee-light.svg`（图标来自 MIT 协议开源图标库 `@lobehub/icons` 及内联矢量）。
 
 ---
 

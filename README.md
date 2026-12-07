@@ -2,28 +2,33 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Jack11111eee" src="./assets/hero-dark.svg" width="100%" />
+  <img alt="Hi, I'm Jack11111eee" src="./assets/hero-dark.svg" width="100%" />
 </picture>
 
 <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=3B76C4&vCenter=true&width=640&height=30&lines=Building+AI+coding+agents+%26+visual+developer+tools;5%2C139+contributions+across+systems+%26+agent+workflows;TypeScript+%C2%B7+Python+%C2%B7+Swift+%C2%B7+C" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=1D4ED8&vCenter=true&width=640&height=30&lines=Building+AI+coding+agents+%26+visual+developer+tools;5%2C139+contributions+across+systems+%26+agent+workflows;TypeScript+%C2%B7+Python+%C2%B7+Swift+%C2%B7+C" />
-  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=3B76C4&vCenter=true&width=640&height=30&lines=Building+AI+coding+agents+%26+visual+developer+tools;5%2C139+contributions+across+systems+%26+agent+workflows;TypeScript+%C2%B7+Python+%C2%B7+Swift+%C2%B7+C" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=3B76C4&vCenter=true&width=640&height=30&lines=Designing+multi-agent+workflows+%26+shipping+with+AI+agents;Devoting+to+Computer+Vision+%26+3DQA+fields" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=1D4ED8&vCenter=true&width=640&height=30&lines=Designing+multi-agent+workflows+%26+shipping+with+AI+agents;Devoting+to+Computer+Vision+%26+3DQA+fields" />
+  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=3B76C4&vCenter=true&width=640&height=30&lines=Designing+multi-agent+workflows+%26+shipping+with+AI+agents;Devoting+to+Computer+Vision+%26+3DQA+fields" />
 </picture>
 
 ---
 
 ### About Me
 
-| | |
-| :--- | :--- |
-| **Building** | AI Coding Agents & Visual DevTools (`mermaid-canvas`, `CodeTrail`, `idi`) |
-| **Focus** | Multi-Agent Systems · Operating Systems · macOS Utilities |
-| **Exploring** | Agent Orchestration · Systems Programming · Local-first Tooling |
-| **Contact** | [`jackkk111e@gmail.com`](mailto:jackkk111e@gmail.com) · Personal Site / Blog *(coming soon)* |
-<!-- When your personal site/blog is live, replace `Personal Site / Blog *(coming soon)*` above with: [`your-domain.dev`](https://your-domain.dev) -->
+- **Agent Workflows & Multi-Agent Systems** — Designing coding-agent orchestration, multi-agent pipelines, and interactive AI developer tools (`mermaid-canvas`, `CodeTrail`, `idi`).
+- **3DQA & Computer Vision Research** — Working on 3D Quality Assessment (3DQA) and visual perception research.
+- **Contact** — [`jackkkkk1e@gmail.com`](mailto:jackkkkk1e@gmail.com) · Personal Site *(coming soon)*
+<!-- When your personal site is live, replace `Personal Site *(coming soon)*` above with: [`your-domain.dev`](https://your-domain.dev) -->
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/models-marquee-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/models-marquee-light.svg" />
+  <img alt="Models I Actually Use - Not Sponsored (Sadly)" src="./assets/models-marquee-dark.svg" width="100%" />
+</picture>
 
 ---
 
@@ -46,26 +51,6 @@
     <img src="./assets/git-wrapped-2026.jpg" alt="Git Wrapped 2026" width="100%" />
   </a>
 </p>
-
----
-
-### Contribution Analytics
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/metrics-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile/metrics-light.svg" />
-  <img alt="GitHub Contribution Analytics" src="./profile/metrics-dark.svg" width="100%" />
-</picture>
-
----
-
-### Tech Stack
-
-| Domain | Stack |
-| :--- | :--- |
-| **Languages** | `TypeScript` `Python` `Swift` `JavaScript` `C` |
-| **AI & Agents** | `Claude Code` `Codex` `OpenCode` `Multi-Agent Workflows` |
-| **Workflow & Systems** | `React` `Node.js` `Git` `macOS` `Linux` |
 
 ---
 

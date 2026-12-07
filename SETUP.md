@@ -43,9 +43,9 @@ gh repo create Jack11111eee/Jack11111eee --public --source=. --remote=origin --p
 
 在 [README.md](./README.md) 里都已经给你留好了精确位置：
 
-1. **接入 `tokscale.ai`（AI Token 战报）**：
-   - 终端跑一次 `bunx tokscale login` 同步你的 Claude Code / Codex / OpenCode 用量；
-   - 到 `README.md` 的 `### AI Token Telemetry` 下，删掉占位 `<picture>`，取消下面注释的 `<a href="https://tokscale.ai/...">` 即可。
+1. **`tokscale.ai`（已接入）**：
+   - 已绑定你的在线战报卡片：`https://tokscale.ai/u/Jack11111eee`，支持深浅色自动切换。
+   - 如需切换其他版式，只需修改 `README.md` 链接里的 `template=` 参数（可选：`minimal`、`graph`、`blueprint`、`vitals`、`terminal`、`classic`、`orbit`、`receipt`）。
 2. **更新 `git-wrapped.com`（已嵌入）**：
    - 你的 2026 年度卡片已经保存到 `./assets/git-wrapped-2026.jpg` 并全宽嵌入到 `### 2026 Wrapped` 下；之后跨年只需替换该图片文件即可。
 3. **上线个人主页 / 博客链接**：

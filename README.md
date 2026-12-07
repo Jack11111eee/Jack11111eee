@@ -29,19 +29,13 @@
 
 ### AI Token Telemetry
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tokscale-placeholder-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/tokscale-placeholder-light.svg" />
-  <img alt="AI Token Telemetry" src="./assets/tokscale-placeholder-dark.svg" width="100%" />
-</picture>
-
-<!--
-Once your tokscale.ai profile is active, replace the <picture> block above with the live card:
-
 <a href="https://tokscale.ai/u/Jack11111eee">
-  <img src="https://tokscale.ai/api/badge/Jack11111eee/svg?template=graph&period=month" alt="Tokscale AI Token Usage" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://tokscale.ai/api/embed/Jack11111eee/svg?template=minimal&theme=dark&color=blue&graph=1&rank=percent" />
+    <source media="(prefers-color-scheme: light)" srcset="https://tokscale.ai/api/embed/Jack11111eee/svg?template=minimal&theme=light&color=blue&graph=1&rank=percent" />
+    <img alt="Tokscale AI Token Usage" src="https://tokscale.ai/api/embed/Jack11111eee/svg?template=minimal&theme=dark&color=blue&graph=1&rank=percent" width="100%" />
+  </picture>
 </a>
--->
 
 ---
 

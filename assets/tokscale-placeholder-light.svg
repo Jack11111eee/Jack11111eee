@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="92" viewBox="0 0 840 92" fill="none">
-  <rect x="0.5" y="0.5" width="839" height="91" rx="6" fill="#ffffff" stroke="#d0d7de"/>
-  <rect x="1" y="1" width="3" height="90" rx="1.5" fill="#b91c1c"/>
-  <text x="22" y="34" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">AI Token Telemetry  ·  tokscale.ai</text>
-  <text x="22" y="58" fill="#656d76" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Pending sync — run "bunx tokscale login" and uncomment the live badge in README.md</text>
-  <text x="818" y="34" text-anchor="end" fill="#1d4ed8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">READY TO LINK</text>
-</svg>

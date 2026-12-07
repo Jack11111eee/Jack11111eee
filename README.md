@@ -17,10 +17,16 @@
 
 ### About Me
 
-- **Agent Workflows & Multi-Agent Systems** — Designing coding-agent orchestration, multi-agent pipelines, and interactive AI developer tools (`mermaid-canvas`, `CodeTrail`, `idi`).
-- **3DQA & Computer Vision Research** — Working on 3D Quality Assessment (3DQA) and visual perception research.
-- **Contact** — [`jackkkkk1e@gmail.com`](mailto:jackkkkk1e@gmail.com) · Personal Site *(coming soon)*
-<!-- When your personal site is live, replace `Personal Site *(coming soon)*` above with: [`your-domain.dev`](https://your-domain.dev) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
+  <img alt="Building multi-agent workflows and researching 3D Question Answering (3DQA) in Computer Vision." src="./assets/about-dark.svg" width="100%" />
+</picture>
+
+<br />
+
+`Email` [`jackkkkk1e@gmail.com`](mailto:jackkkkk1e@gmail.com) · `Site` Personal website *(coming soon)*
+<!-- When your personal site is live, replace `Personal website *(coming soon)*` above with: [`your-domain.dev`](https://your-domain.dev) -->
 
 <br />
 

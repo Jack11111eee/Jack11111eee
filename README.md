@@ -31,9 +31,9 @@
 
 <a href="https://tokscale.ai/u/Jack11111eee">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://tokscale.ai/api/embed/Jack11111eee/svg?template=minimal&theme=dark&color=blue&graph=1&rank=percent" />
-    <source media="(prefers-color-scheme: light)" srcset="https://tokscale.ai/api/embed/Jack11111eee/svg?template=minimal&theme=light&color=blue&graph=1&rank=percent" />
-    <img alt="Tokscale AI Token Usage" src="https://tokscale.ai/api/embed/Jack11111eee/svg?template=minimal&theme=dark&color=blue&graph=1&rank=percent" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://tokscale.ai/api/embed/Jack11111eee/svg?theme=dark&graph=1&tokens=full&cost=full" />
+    <source media="(prefers-color-scheme: light)" srcset="https://tokscale.ai/api/embed/Jack11111eee/svg?theme=light&graph=1&tokens=full&cost=full" />
+    <img alt="Tokscale Stats" src="https://tokscale.ai/api/embed/Jack11111eee/svg?graph=1&tokens=full&cost=full" width="100%" />
   </picture>
 </a>
 

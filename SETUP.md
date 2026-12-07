@@ -40,16 +40,15 @@ gh repo create Jack11111eee/Jack11111eee --public --source=. --remote=origin --p
 
 ---
 
-## 3. 后续随时接入的 3 个预留位
+## 3. 后续随时接入 / 更新的预留位
 
 在 [README.md](./README.md) 里都已经给你留好了精确位置：
 
 1. **接入 `tokscale.ai`（AI Token 战报）**：
    - 终端跑一次 `bunx tokscale login` 同步你的 Claude Code / Codex / OpenCode 用量；
    - 到 `README.md` 的 `### AI Token Telemetry` 下，删掉占位 `<picture>`，取消下面注释的 `<a href="https://tokscale.ai/...">` 即可。
-2. **接入 `git-wrapped.com`（年度总结卡片）**：
-   - 去 [git-wrapped.com](https://git-wrapped.com/) 生成你的年度卡片并复制它的 Markdown 图片地址；
-   - 贴到 `### Yearly & Streak` 下预留的注释位置即可。
+2. **更新 `git-wrapped.com`（已嵌入）**：
+   - 你的 2026 年度卡片已经保存到 `./assets/git-wrapped-2026.jpg` 并嵌入到 `### Yearly & Streak` 右侧；之后跨年只需替换该图片文件即可。
 3. **上线个人主页 / 博客链接**：
    - 等你的个人主页部署好后，把 `About Me` 表格里 `Personal Site / Blog *(coming soon)*` 改成 `[your-domain.dev](https://your-domain.dev)` 即可。
 

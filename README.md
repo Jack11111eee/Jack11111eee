@@ -47,19 +47,22 @@ Once your tokscale.ai profile is active, replace the <picture> block above with 
 
 ### Yearly & Streak
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/streak-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./profile/streak-light.svg" />
-  <img alt="GitHub Streak Stats" src="./profile/streak-dark.svg" />
-</picture>
-
-<!--
-Once you generate your card on https://git-wrapped.com/, paste it side-by-side or right below:
-
-<a href="https://git-wrapped.com/">
-  <img src="https://git-wrapped.com/api/card/Jack11111eee?theme=dark" alt="Git Wrapped Yearly Card" />
-</a>
--->
+<table>
+  <tr>
+    <td valign="middle" align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./profile/streak-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./profile/streak-light.svg" />
+        <img alt="GitHub Streak Stats" src="./profile/streak-dark.svg" />
+      </picture>
+    </td>
+    <td valign="middle" align="center">
+      <a href="https://git-wrapped.com/">
+        <img src="./assets/git-wrapped-2026.jpg" alt="Git Wrapped 2026" width="260" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 ---
 

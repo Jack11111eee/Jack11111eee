@@ -5,14 +5,6 @@
   <img alt="Hi, I'm Jack11111eee" src="./assets/hero-dark.svg" width="100%" />
 </picture>
 
-<br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=3B76C4&vCenter=true&width=640&height=30&lines=Designing+multi-agent+workflows+%26+shipping+with+AI+agents;Devoting+to+Computer+Vision+%26+3DQA+fields" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=1D4ED8&vCenter=true&width=640&height=30&lines=Designing+multi-agent+workflows+%26+shipping+with+AI+agents;Devoting+to+Computer+Vision+%26+3DQA+fields" />
-  <img alt="Typing SVG" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1400&color=3B76C4&vCenter=true&width=640&height=30&lines=Designing+multi-agent+workflows+%26+shipping+with+AI+agents;Devoting+to+Computer+Vision+%26+3DQA+fields" />
-</picture>
-
 ---
 
 ### About Me

@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="74" viewBox="0 0 840 74" fill="none">
-  <text x="0" y="27" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="500" letter-spacing="-0.2">Building <tspan fill="#3b76c4" font-weight="600">multi-agent workflows</tspan> and shipping with AI daily —</text>
-  <text x="0" y="57" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19.5" font-weight="500" letter-spacing="-0.2">while researching <tspan fill="#d94854" font-weight="600">3D Question Answering (3DQA)</tspan> in Computer Vision.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="64" viewBox="0 0 840 64" fill="none">
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="-0.1" fill="#8b949e">
+    <text x="0" y="24">Building <tspan fill="#e6edf3" font-weight="600">multi-agent workflows</tspan> and shipping with AI daily,</text>
+    <text x="0" y="52">while researching <tspan fill="#e6edf3" font-weight="600">3D Question Answering</tspan> in computer vision.</text>
+  </g>
 </svg>

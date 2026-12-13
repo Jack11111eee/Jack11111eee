@@ -151,8 +151,8 @@
     <!-- Blue + Crimson Accent Hairline (fades seamlessly once submerged by snowbank) -->
     <g class="divider-lines">
       <line x1="0" y1="78" x2="840" y2="78" stroke="#e5e7eb" stroke-width="1"/>
-      <line x1="0" y1="78" x2="52" y2="78" stroke="#1d4ed8" stroke-width="2"/>
-      <line x1="56" y1="78" x2="70" y2="78" stroke="#b91c1c" stroke-width="2"/>
+      <line x1="0" y1="78" x2="52" y2="78" stroke="#0969da" stroke-width="2"/>
+      <line x1="56" y1="78" x2="70" y2="78" stroke="#54aeff" stroke-width="2"/>
     </g>
 
     <!-- Native 2-Line Typing Animation (bottom edge sits at y ~ 120) -->
@@ -160,7 +160,7 @@
       <animate id="d0" attributeName="d" begin="0s;d1.end" dur="6400ms" fill="remove"
         values="m0,112 h0 ; m0,112 h540 ; m0,112 h540 ; m0,112 h0" keyTimes="0;0.58;0.84;1"/>
     </path>
-    <text font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#1d4ed8" font-size="15" font-weight="500" dominant-baseline="middle" x="0" text-anchor="start">
+    <text font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#0969da" font-size="15" font-weight="500" dominant-baseline="middle" x="0" text-anchor="start">
       <textPath xlink:href="#typePath0">Designing multi-agent workflows &amp; shipping with AI agents</textPath>
     </text>
 
@@ -168,7 +168,7 @@
       <animate id="d1" attributeName="d" begin="d0.end" dur="5600ms" fill="remove"
         values="m0,112 h0 ; m0,112 h400 ; m0,112 h400 ; m0,112 h0" keyTimes="0;0.55;0.82;1"/>
     </path>
-    <text font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#1d4ed8" font-size="15" font-weight="500" dominant-baseline="middle" x="0" text-anchor="start">
+    <text font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" fill="#0969da" font-size="15" font-weight="500" dominant-baseline="middle" x="0" text-anchor="start">
       <textPath xlink:href="#typePath1">Devoting to Computer Vision &amp; 3DQA fields</textPath>
     </text>
 

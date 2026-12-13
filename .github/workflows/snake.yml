@@ -20,8 +20,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake-dark.svg?color_snake=%233b76c4&color_dots=%23161b22,%231c2533,%23263b59,%2330588f,%23d94854
-            dist/github-snake-light.svg?color_snake=%231d4ed8&color_dots=%23ebedf0,%23dbeafe,%2393c5fd,%233b82f6,%23b91c1c
+            dist/github-snake-dark.svg?color_snake=%2379c0ff&color_dots=%23161b22,%230c2d6b,%230d419d,%231f6feb,%2358a6ff
+            dist/github-snake-light.svg?color_snake=%230550ae&color_dots=%23ebedf0,%23ddf4ff,%2380ccff,%23218bff,%230969da
 
       - name: Push Snake SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
